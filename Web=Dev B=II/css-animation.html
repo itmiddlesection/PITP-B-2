@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animation</title>
+</head>
+<style>
+    .animation{
+        background-color: green;
+        color: white;
+        width: 50px;
+        height: 50px;
+        margin-top: 15px;
+        padding: 10px 10px 10px 10px;
+        animation-name: myDiv;
+        animation-duration: 10s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+    }
+    
+    @keyframes myDiv{
+        0% {
+           
+            background-color: aquamarine;
+        }
+        5% {
+            background-color: bisque;
+        }
+        10% {
+           background-color: aqua;
+        }
+        15% {
+            background-color: yellowgreen;
+        }
+        20%{
+            background-color: brown;
+        }
+        50%{
+            background-color: burlywood;
+        }
+        100% {
+            background-color: blue;
+        }
+    }
+</style>
+<body>
+    <h1>CSS Animation</h1>
+    <button type="button"> Click Here</button>
+
+    <div class="animation">
+        Hi Iam A div
+    </div>
+</body>
+</html>
